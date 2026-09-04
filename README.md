@@ -3,7 +3,7 @@
 I'm an Embedded Software Engineer and Subject Matter Expert based in Munich, Germany, with a passion for building efficient, scalable hardware-software ecosystems. 
 
 ## 🛠️ Background & Experience
-*   **Currently:** Software Engineer and SME for new product lines at EGYM SE.
+*   **Currently:** Software Engineer and SME for a new product line at EGYM SE.
 *   **Previously:** Lead Software Engineer at Nerite GmbH, with prior embedded systems experience at Thirdwayv, Atmel, and Tegrom.
 *   **Education:** M.Sc. in Embedded Systems (Saarland University) & B.Sc. in Electrical Engineering (Loughborough University).
 
@@ -13,5 +13,4 @@ I'm an Embedded Software Engineer and Subject Matter Expert based in Munich, Ger
 *   Bridge the gap between hardware constraints and software performance.
 
 ## 📫 Let's Connect
-*   [LinkedIn](your-linkedin-url-here)
-*   [Portfolio/Website](your-website-url-here)
+*   [LinkedIn](https://www.linkedin.com/in/beshoysaad/)
