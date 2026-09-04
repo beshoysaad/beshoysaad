@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Beshoy! 👋
 
-<!--
-**beshoysaad/beshoysaad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Embedded Software Engineer and Subject Matter Expert based in Munich, Germany, with a passion for building efficient, scalable hardware-software ecosystems. 
 
-Here are some ideas to get you started:
+## 🛠️ Background & Experience
+*   **Currently:** Software Engineer and SME for new product lines at EGYM SE.
+*   **Previously:** Lead Software Engineer at Nerite GmbH, with prior embedded systems experience at Thirdwayv, Atmel, and Tegrom.
+*   **Education:** M.Sc. in Embedded Systems (Saarland University) & B.Sc. in Electrical Engineering (Loughborough University).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 What I Do
+*   Develop robust embedded software and IoT solutions.
+*   Optimize deployments and reduce operational costs (e.g., driving savings of ~€1,000 per deployment in recent architecture optimizations).
+*   Bridge the gap between hardware constraints and software performance.
+
+## 📫 Let's Connect
+*   [LinkedIn](your-linkedin-url-here)
+*   [Portfolio/Website](your-website-url-here)
