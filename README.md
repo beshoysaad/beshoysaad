@@ -4,7 +4,7 @@ I'm an Embedded Software Engineer and Subject Matter Expert based in Munich, Ger
 
 ## 🛠️ Background & Experience
 *   **Currently:** Software Engineer and SME for a new product line at EGYM SE.
-*   **Previously:** Lead Software Engineer at Nerite GmbH, with prior embedded systems experience at Thirdwayv, Atmel, and Tegrom.
+*   **Previously:** Embedded Engineer at Nerite GmbH, with prior embedded systems experience at Thirdwayv, Atmel, and Tegrom.
 *   **Education:** M.Sc. in Embedded Systems (Saarland University) & B.Sc. in Electrical Engineering (Loughborough University).
 
 ## 💡 What I Do
